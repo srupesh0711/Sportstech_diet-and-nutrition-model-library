@@ -10,15 +10,15 @@
 	</parent>
 	<groupId>com.sportstech</groupId>
 	<artifactId>diet-and-nutrition-model-library</artifactId>
-	<version>0.0.1-SNAPSHOT-1</version>
+	<version>0.0.1</version>
 	<name>diet-and-nutrition-model-library</name>
 	<description>Model library for diet and nutrition</description>
 	<properties>
 		<java.version>17</java.version>
-		<stl-config.version>0.0.7-SNAPSHOT-1</stl-config.version>
-		<common-model-library.version>0.0.7-SNAPSHOT-1</common-model-library.version>
-		<user-model-library.version>0.0.7-SNAPSHOT-1</user-model-library.version>
-		<enum-model.version>0.0.2-SNAPSHOT-1</enum-model.version>
+		<stl-config.version>0.0.7</stl-config.version>
+		<common-model-library.version>0.0.7</common-model-library.version>
+		<user-model-library.version>0.0.7</user-model-library.version>
+		<enum-model.version>0.0.2</enum-model.version>
 	</properties>
 	<dependencies>
 		<dependency>
