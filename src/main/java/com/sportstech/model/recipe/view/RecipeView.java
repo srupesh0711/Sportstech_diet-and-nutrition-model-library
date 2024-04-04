@@ -204,6 +204,10 @@ public class RecipeView extends AuditEntity {
 	@Column(name = "diet_categories")
 	private String dietCategories;
 
+	@Builder.Default
+	@Column(name = "content_access_level")
+	private Long contentAccessLevel = 0L;
+
 	@Transient
 	@JsonView(value = { Views.Base.class })
 	private String title;
