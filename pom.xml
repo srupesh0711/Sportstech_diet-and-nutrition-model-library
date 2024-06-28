@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>com.sportstech</groupId>
 	<artifactId>diet-and-nutrition-model-library</artifactId>
-	<version>0.0.6-SNAPSHOT-1</version>
+	<version>0.0.6</version>
 	<name>diet-and-nutrition-model-library</name>
 	<description>Model library for diet and nutrition</description>
 	<properties>
