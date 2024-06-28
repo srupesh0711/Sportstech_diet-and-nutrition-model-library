@@ -96,20 +96,23 @@ public class Recipe extends AuditEntity {
 	@Patchable
 	private String difficulty;
 
+	@Builder.Default
 	@Column(name = "rated_by_user_count")
 	@JsonView(value = { Views.Base.class })
 	@Patchable
-	private Long ratedByUserCount;
+	private Long ratedByUserCount = 0l;
 
+	@Builder.Default
 	@Column(name = "average_rating")
 	@JsonView(value = { Views.Base.class })
 	@Patchable
-	private Double averageRating;
+	private Double averageRating = 0d;
 
+	@Builder.Default
 	@Column(name = "pinned_by_user_count")
 	@JsonView(value = { Views.Base.class })
 	@Patchable
-	private Long pinnedByUserCount;
+	private Long pinnedByUserCount = 0l;
 
 	@Column(name = "page_link")
 	@JsonView(value = { Views.Base.class })
